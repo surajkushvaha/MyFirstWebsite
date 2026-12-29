@@ -6,8 +6,8 @@
 <asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" runat="Server">
 
     <div class="card p-4">
-        <div class="media align-items-center">
-            <div class="media-body">
+        <div class="d-flex align-items-center">
+            <div class="flex-grow-1">
                 <p>
                     As per the directive of Gujarat Technological University, Darshan Institute Engineering
                     & Technology had set up the Women’s Development Committee in March 2011. The objectives

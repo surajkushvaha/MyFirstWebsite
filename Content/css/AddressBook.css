@@ -6,3 +6,8 @@ a:hover{
     text-decoration:none;
     color:skyblue;
 }
+
+/* Bootstrap 5 underlines every link; keep them plain as before. */
+a:not(:hover) {
+    text-decoration: none;
+}

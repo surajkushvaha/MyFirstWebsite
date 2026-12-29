@@ -5,8 +5,8 @@
 </asp:Content>
 <asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" runat="Server">
     <div class="card p-4">
-        <div class="media">
-            <div class="media-body">
+        <div class="d-flex">
+            <div class="flex-grow-1">
                 <h6>The primary focus of SC-ST Cell is to:</h6>
                 <ul>
                     <li>Empower students belonging to the backward sections of societies belonging to the

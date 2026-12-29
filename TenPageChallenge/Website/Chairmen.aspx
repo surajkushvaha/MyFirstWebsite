@@ -10,8 +10,8 @@
 
 <p>At Institute, we have highly qualified, experienced and dedicated faculty, state of art infrastructure and a pleasant environment, which empowers the students to meet the varied challenging requirements. With a long and rewarding history of achievement in education behind us, our management team will continue to move progressive together with determination, dignity, and enthusiasm.</p>
 
-<div class="text-right">
-<div class="font-italic font-weight-bold">Believe in yourself, with Knowledge and Confidence.</div>
+<div class="text-end">
+<div class="fst-italic fw-bold">Believe in yourself, with Knowledge and Confidence.</div>
 
  - Dr. R.G. Dhamsaniya
     </div>

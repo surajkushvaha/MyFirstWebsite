@@ -7,9 +7,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="stylesheet" href="../Content/CSS/font-awesome.min.css" />
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css"
-        integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm"
-        crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous" />
     <link rel="stylesheet" href="../Content/CSS/StyleSheet.css" />
 
     <title></title>
@@ -30,16 +28,16 @@
                     </a>
                 </div>
                 <div class="col-md-8 p-0">
-                    <div class="row float-right " id="topBadges">
+                    <div class="row float-end " id="topBadges">
 
                         <ul class="nav ">
-                            <li class="nav-item "><a class="nav-link badge bg-light "><i class="fa fa-bell"></i>
+                            <li class="nav-item "><a class="nav-link badge bg-light text-dark"><i class="fa fa-bell"></i>
                                 &nbsp; Student Corner</a></li>
                             <li class="nav-item">|</li>
                             <li class="nav-item"><a class="nav-link badge bg-success text-light"><i class="fa fa-rupee">
                             </i>&nbsp; Pay Fees</a></li>
                             <li class="nav-item">|</li>
-                            <li class="nav-item"><a class="nav-link badge bg-light "><i class="fa fa-bell"></i>&nbsp;
+                            <li class="nav-item"><a class="nav-link badge bg-light text-dark"><i class="fa fa-bell"></i>&nbsp;
                                 NIRF</a></li>
                             <li class="nav-item">|</li>
                             <li class="nav-item"><a class="nav-link badge bg-danger text-light"><i class="fa fa-bell">
@@ -48,7 +46,7 @@
                             <li class="nav-item">
                                 <div class="dropdown">
                                     <span class="badge bg-dark dropdown-toggle text-light" type="button" id="dropdownMenuButton"
-                                        data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" style="font-size: 0.9rem !important;">
+                                        data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false" style="font-size: 0.9rem !important;">
                                         <i class="fa fa-bell"></i>&nbsp; Quick Links</span>
                                     <div class="dropdown-menu" aria-labelledby="dropdownMenuButton">
                                         <a class="dropdown-item" href="#">Action</a>
@@ -65,14 +63,14 @@
                         </ul>
                     </div>
 
-                    <div class="row float-right">
+                    <div class="row float-end">
                         <ul class="nav">
                             <li class="nav-item"><span class="btn " type="button" style="font-size: 0.9rem !important;">
                                 Home
                             </span></li>
                             <li class="nav-item">
                                 <div class="dropdown">
-                                    <span class="btn  dropdown-toggle" type="button" id="dropdownMenuButton" data-toggle="dropdown"
+                                    <span class="btn  dropdown-toggle" type="button" id="dropdownMenuButton" data-bs-toggle="dropdown"
                                         aria-haspopup="true" aria-expanded="false" style="font-size: 0.9rem !important;">
                                         About
                                     </span>
@@ -87,7 +85,7 @@
                             </li>
                             <li class="nav-item">
                                 <div class="dropdown">
-                                    <span class="btn  dropdown-toggle" type="button" id="dropdownMenuButton" data-toggle="dropdown"
+                                    <span class="btn  dropdown-toggle" type="button" id="dropdownMenuButton" data-bs-toggle="dropdown"
                                         aria-haspopup="true" aria-expanded="false" style="font-size: 0.9rem !important;">
                                         Admission
                                     </span>
@@ -100,7 +98,7 @@
                             </li>
                             <li class="nav-item">
                                 <div class="dropdown">
-                                    <span class="btn  dropdown-toggle" type="button" id="dropdownMenuButton" data-toggle="dropdown"
+                                    <span class="btn  dropdown-toggle" type="button" id="dropdownMenuButton" data-bs-toggle="dropdown"
                                         aria-haspopup="true" aria-expanded="false" style="font-size: 0.9rem !important;">
                                         Department
                                     </span>
@@ -113,7 +111,7 @@
                             </li>
                             <li class="nav-item">
                                 <div class="dropdown">
-                                    <span class="btn  dropdown-toggle" type="button" id="dropdownMenuButton" data-toggle="dropdown"
+                                    <span class="btn  dropdown-toggle" type="button" id="dropdownMenuButton" data-bs-toggle="dropdown"
                                         aria-haspopup="true" aria-expanded="false" style="font-size: 0.9rem !important;">
                                         Facilities
                                     </span>
@@ -126,7 +124,7 @@
                             </li>
                             <li class="nav-item">
                                 <div class="dropdown">
-                                    <span class="btn  dropdown-toggle" type="button" id="dropdownMenuButton" data-toggle="dropdown"
+                                    <span class="btn  dropdown-toggle" type="button" id="dropdownMenuButton" data-bs-toggle="dropdown"
                                         aria-haspopup="true" aria-expanded="false" style="font-size: 0.9rem !important;">
                                         Events
                                     </span>
@@ -139,7 +137,7 @@
                             </li>
                             <li class="nav-item">
                                 <div class="dropdown">
-                                    <span class="btn dropdown-toggle" type="button" id="dropdownMenuButton" data-toggle="dropdown"
+                                    <span class="btn dropdown-toggle" type="button" id="dropdownMenuButton" data-bs-toggle="dropdown"
                                         aria-haspopup="true" aria-expanded="false" style="font-size: 0.9rem !important;">
                                         Consultancy
                                     </span>
@@ -152,7 +150,7 @@
                             </li>
                             <li class="nav-item">
                                 <div class="dropdown">
-                                    <span class="btn  dropdown-toggle" type="button" id="dropdownMenuButton" data-toggle="dropdown"
+                                    <span class="btn  dropdown-toggle" type="button" id="dropdownMenuButton" data-bs-toggle="dropdown"
                                         aria-haspopup="true" aria-expanded="false" style="font-size: 0.9rem !important;">
                                         Placement
                                     </span>
@@ -430,27 +428,27 @@
                         <h6 class="text-success">ABOUT US</h6>
                         <hr class="border-light w-25 mt-2" />
                         <ul class="list-unstyled" style="background-image:url('../Content/Images/map2.png');    background-repeat: no-repeat;">
-                            <li class="media">
+                            <li class="d-flex">
                                 <img src="..." />
-                                <div class="media-body">
+                                <div class="flex-grow-1">
                                     <ul class="list-unstyled">
                                         <li>At Hadala, Rajkot - Morbi Highway,</li>
                                         <li>Gujarat-363650, INDIA</li>
                                     </ul>
                                 </div>
                             </li>
-                            <li class="media my-4">
+                            <li class="d-flex my-4">
                                 <img src="..." />
-                                <div class="media-body">
+                                <div class="flex-grow-1">
                                     <ul class="list-unstyled">
                                         <li>(+91) 97277 47310</li>
                                         <li>(+91) 97277 47311</li>
                                     </ul>
                                 </div>
                             </li>
-                            <li class="media">
+                            <li class="d-flex">
                                 <img src="..." />
-                                <div class="media-body">
+                                <div class="flex-grow-1">
                                     <ul class="list-unstyled">
                                         <li>info@darshan.ac.in</li>
                                     </ul>
@@ -476,14 +474,7 @@
         </div>
     </form>
      
-    <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN"
-        crossorigin="anonymous"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js"
-        integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q"
-        crossorigin="anonymous"></script>
-    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"
-        integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl"
-        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
 </body>
 </html>
 

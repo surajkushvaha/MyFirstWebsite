@@ -6,8 +6,8 @@
 <asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" runat="Server">
 
     <div class="card p-4">
-        <div class="media">
-            <div class="media-body">
+        <div class="d-flex">
+            <div class="flex-grow-1">
                 <p>Ragging is a criminal offense. The UGC has framed regulations on curbing the menace
                     of ragging in higher educational institutions, in order to prohibit, prevent and
                     eliminate ragging. These regulations have been notified at the institute website.
