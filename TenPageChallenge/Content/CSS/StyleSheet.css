@@ -20,3 +20,8 @@ body {
 #topBadges > ul > li > a {
     padding:6px;
 }
+
+/* Bootstrap 5 underlines every link; keep them plain as before. */
+a:not(:hover) {
+    text-decoration: none;
+}

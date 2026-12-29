@@ -5,8 +5,8 @@
 </asp:Content>
 <asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" runat="Server">
     <div class="card p-4">
-        <div class="media">
-            <div class="media-body">
+        <div class="d-flex">
+            <div class="flex-grow-1">
                 <p>
                     The institute has carved a unique niche when it comes to addressing the grievances
                     faced by any student or staff member of the institute. The institute has defined

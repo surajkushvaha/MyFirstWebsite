@@ -5,8 +5,8 @@
 </asp:Content>
 <asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" runat="Server">
     <div class="card p-4">
-        <div class="media">
-            <div class="media-body">
+        <div class="d-flex">
+            <div class="flex-grow-1">
                 The Board of Management is the central decision-making body of the Institute. It
                 is composed of individuals from the management, representative from the University,
                 senior faculty members, individuals from the industry. It evaluates the work, assesses
